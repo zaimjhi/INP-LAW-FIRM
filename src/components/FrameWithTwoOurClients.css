@@ -1,0 +1,121 @@
+.our-clients2,
+.our-clients3 {
+  position: relative;
+  display: inline-block;
+}
+.our-clients2 {
+  height: 49px;
+  font-weight: 600;
+  -webkit-text-stroke: 1px rgba(171, 111, 103, 0.2);
+}
+.our-clients3 {
+  width: 162px;
+  font-size: var(--body-text-1-size);
+  color: var(--text);
+  flex-shrink: 0;
+  z-index: 1;
+  margin-left: -234px;
+}
+.frame-with-text {
+  width: 234px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.imran-nating4 {
+  margin: 0;
+  align-self: stretch;
+  height: 294px;
+  position: relative;
+  font-size: inherit;
+  font-weight: 400;
+  font-family: inherit;
+  white-space: pre-wrap;
+  display: inline-block;
+}
+.group-icon1,
+.group-icon10,
+.group-icon2,
+.group-icon3,
+.group-icon4,
+.group-icon5,
+.group-icon6,
+.group-icon7,
+.group-icon8,
+.group-icon9 {
+  align-self: stretch;
+  height: 3px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.konsultan-hukum-retainer-text {
+  align-self: stretch;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--gap-6xl);
+  text-align: left;
+  font-size: var(--heading42-size);
+  color: var(--primary);
+  font-family: var(--body-text-1);
+}
+.background-rectangle2,
+.frame-with-two-our-clients,
+.konsultan-hukum-retainer-text {
+  display: flex;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+.background-rectangle2 {
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gap-37xl);
+  min-width: 627px;
+  text-align: justify;
+  font-size: var(--heading1-size);
+  color: var(--text);
+  font-family: var(--heading1);
+}
+.frame-with-two-our-clients {
+  align-self: stretch;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--gap-61xl);
+  text-align: left;
+  font-size: var(--heading31-size);
+  color: transparent;
+  font-family: var(--body-text-1);
+}
+@media screen and (max-width: 1050px) {
+  .our-clients2 {
+    font-size: var(--heading42-size);
+  }
+  .imran-nating4 {
+    font-size: var(--font-size-22xl);
+  }
+}
+@media screen and (max-width: 750px) {
+  .background-rectangle2 {
+    gap: var(--gap-37xl);
+    min-width: 100%;
+  }
+  .frame-with-two-our-clients {
+    gap: var(--gap-61xl);
+  }
+}
+@media screen and (max-width: 450px) {
+  .our-clients2 {
+    font-size: var(--font-size-5xl);
+  }
+  .our-clients3 {
+    font-size: var(--font-size-base);
+  }
+  .imran-nating4 {
+    font-size: var(--font-size-6xl);
+  }
+  .frame-with-two-our-clients {
+    gap: var(--gap-61xl);
+  }
+}

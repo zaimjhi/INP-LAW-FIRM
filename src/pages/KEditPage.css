@@ -1,0 +1,66 @@
+.edit-blog {
+  margin: 0;
+  height: 78px;
+  position: relative;
+  font-size: inherit;
+  font-weight: 700;
+  font-family: inherit;
+  display: inline-block;
+}
+.homedashboardedit {
+  position: relative;
+  font-size: var(--tiny-text-size);
+  color: var(--disable);
+}
+.frame-input-editor,
+.frame-input-editor-wrapper {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.frame-input-editor {
+  flex-direction: column;
+  gap: var(--gap-5xs);
+}
+.frame-input-editor-wrapper {
+  width: 1280px;
+  flex-direction: row;
+  max-width: 100%;
+  text-align: left;
+  font-size: var(--heading21-size);
+  color: var(--text);
+  font-family: var(--body-text-1);
+}
+.k-edit-page {
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: var(--padding-23xl) var(--padding-xl) 175px;
+  box-sizing: border-box;
+  gap: var(--gap-48xl);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+  letter-spacing: normal;
+}
+@media screen and (max-width: 1050px) {
+  .edit-blog {
+    font-size: var(--font-size-32xl);
+  }
+}
+@media screen and (max-width: 750px) {
+  .k-edit-page {
+    gap: var(--gap-48xl);
+  }
+}
+@media screen and (max-width: 450px) {
+  .edit-blog {
+    font-size: var(--font-size-19xl);
+  }
+  .k-edit-page {
+    gap: var(--gap-48xl);
+  }
+}

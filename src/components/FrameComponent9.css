@@ -1,0 +1,218 @@
+.frame-child23 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: var(--br-3xs);
+  background-color: var(--secondary);
+  border: 2px solid var(--secondary);
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  display: none;
+}
+.icon55 {
+  position: absolute;
+  top: 15px;
+  left: 18px;
+  width: 6px;
+  height: 12px;
+  object-fit: contain;
+  z-index: 1;
+}
+.frame-child24,
+.rectangle-parent10 {
+  height: 42px;
+  width: 42px;
+  position: relative;
+  border-radius: var(--br-3xs);
+  background-color: var(--secondary);
+  border: 2px solid var(--secondary);
+  box-sizing: border-box;
+}
+.frame-child24 {
+  background-color: var(--primary);
+  border: 2px solid var(--primary);
+  display: none;
+}
+.div14 {
+  position: relative;
+  z-index: 1;
+}
+.frame-child25,
+.rectangle-parent11 {
+  border-radius: var(--br-3xs);
+  border: 2px solid var(--primary);
+  box-sizing: border-box;
+}
+.rectangle-parent11 {
+  flex: 1;
+  background-color: var(--primary);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-xs);
+  min-width: 16px;
+  color: var(--background);
+}
+.frame-child25 {
+  height: 42px;
+  width: 42px;
+  position: relative;
+  display: none;
+}
+.div15 {
+  position: relative;
+  z-index: 1;
+}
+.frame-child26,
+.rectangle-parent12 {
+  border-radius: var(--br-3xs);
+  border: 2px solid var(--primary);
+}
+.rectangle-parent12 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-xs) var(--padding-base) var(--padding-xs)
+    var(--padding-mid);
+}
+.frame-child26 {
+  height: 42px;
+  width: 42px;
+  position: relative;
+  box-sizing: border-box;
+  display: none;
+}
+.div16 {
+  position: relative;
+  z-index: 1;
+}
+.frame-child27,
+.rectangle-parent13 {
+  border-radius: var(--br-3xs);
+  border: 2px solid var(--primary);
+}
+.rectangle-parent13 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-xs) var(--padding-base) var(--padding-xs)
+    var(--padding-mid);
+}
+.frame-child27 {
+  height: 42px;
+  width: 42px;
+  position: relative;
+  box-sizing: border-box;
+  display: none;
+}
+.div17 {
+  height: 18px;
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+}
+.frame-child28,
+.rectangle-parent14 {
+  border-radius: var(--br-3xs);
+  border: 2px solid var(--primary);
+  box-sizing: border-box;
+}
+.rectangle-parent14 {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-xs);
+  min-width: 16px;
+}
+.frame-child28 {
+  height: 42px;
+  width: 42px;
+  position: relative;
+  display: none;
+}
+.div18 {
+  position: relative;
+  z-index: 1;
+}
+.footerframegroup,
+.rectangle-parent15 {
+  display: flex;
+  flex-direction: row;
+  box-sizing: border-box;
+}
+.rectangle-parent15 {
+  flex: 1;
+  border-radius: var(--br-3xs);
+  border: 2px solid var(--primary);
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-xs);
+  min-width: 16px;
+}
+.footerframegroup {
+  width: 362px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 var(--padding-xl) 0 0;
+  gap: var(--gap-lg);
+  max-width: 100%;
+}
+.frame-child29 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: var(--br-3xs);
+  background-color: var(--secondary);
+  border: 2px solid var(--secondary);
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  display: none;
+}
+.icon56 {
+  position: absolute;
+  top: calc(50% - 6px);
+  left: calc(50% - 3px);
+  width: 6px;
+  height: 12px;
+  object-fit: contain;
+  z-index: 1;
+}
+.rectangle-parent16 {
+  height: 42px;
+  width: 42px;
+  position: absolute;
+  margin: 0 !important;
+  top: 0;
+  right: 14px;
+  border-radius: var(--br-3xs);
+  background-color: var(--secondary);
+  border: 2px solid var(--secondary);
+  box-sizing: border-box;
+}
+.footerframegroup-parent {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 var(--padding-sm) var(--padding-32xl);
+  box-sizing: border-box;
+  position: relative;
+  max-width: 100%;
+  text-align: center;
+  font-size: var(--tiny-text-size);
+  color: var(--text);
+  font-family: var(--body-text-1);
+}
+@media screen and (max-width: 450px) {
+  .footerframegroup {
+    flex-wrap: wrap;
+  }
+}

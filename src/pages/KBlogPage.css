@@ -1,0 +1,227 @@
+.sub-title-frame {
+  height: 714px;
+  flex: 1;
+  position: relative;
+  border-radius: 0 0 var(--br-31xl) var(--br-31xl);
+  max-width: 100%;
+  overflow: hidden;
+  object-fit: cover;
+}
+.main-frame {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 var(--padding-5xs) var(--padding-35xl) var(--padding-6xs);
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.body-btn19 {
+  align-self: stretch;
+  width: 132px;
+  position: relative;
+  display: inline-block;
+}
+.body-btn-wrapper,
+.body-btn18 {
+  display: flex;
+  flex-direction: row;
+  box-sizing: border-box;
+}
+.body-btn18 {
+  align-self: stretch;
+  width: 172px;
+  border-radius: var(--br-31xl);
+  border: 2px solid var(--background);
+  overflow: hidden;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-3xs);
+}
+.body-btn-wrapper {
+  width: 1320px;
+  height: 44px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 var(--padding-xl);
+  max-width: 100%;
+}
+.navbar-child {
+  height: 43px;
+  width: 256px;
+  position: relative;
+  object-fit: cover;
+}
+.texthover1 {
+  margin: 0;
+  height: 39px;
+  position: relative;
+  font-size: inherit;
+  font-weight: 500;
+  font-family: inherit;
+  display: inline-block;
+}
+.texthover {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-11xs) 0 0;
+}
+.texthover3 {
+  margin: 0;
+  height: 39px;
+  position: relative;
+  font-size: inherit;
+  font-weight: 500;
+  font-family: inherit;
+  display: inline-block;
+}
+.texthover2 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-12xs) 0 0;
+}
+.texthover5 {
+  margin: 0;
+  position: relative;
+  font-size: inherit;
+  font-weight: 500;
+  font-family: inherit;
+}
+.texthover-parent,
+.texthover4 {
+  display: flex;
+  flex-direction: row;
+}
+.texthover4 {
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-10xs) 0 0;
+}
+.texthover-parent {
+  margin: 0;
+  width: 455px;
+  overflow-x: auto;
+  flex-shrink: 0;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-53xl);
+  max-width: 100%;
+  text-align: left;
+  font-size: var(--heading42-size);
+  color: var(--background);
+  font-family: var(--body-text-1);
+}
+.icon7 {
+  height: 20px;
+  width: 20px;
+}
+.eng,
+.icon7,
+.icon8 {
+  position: relative;
+}
+.icon8 {
+  height: 6px;
+  width: 12px;
+}
+.chng-leng-btn {
+  border-radius: var(--br-113xl);
+  border: 2px solid var(--background);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: var(--padding-3xs) var(--padding-3xl) var(--padding-3xs)
+    var(--padding-lg);
+  gap: var(--gap-xs);
+}
+.k-blog-page,
+.navbar {
+  width: 100%;
+  display: flex;
+  box-sizing: border-box;
+  text-align: left;
+  font-size: var(--body-text-1-size);
+  color: var(--background);
+  font-family: var(--body-text-1);
+}
+.navbar {
+  margin: 0 !important;
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  backdrop-filter: blur(9.8px);
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: var(--padding-19xl) var(--padding-18xl);
+  gap: var(--gap-xl);
+  max-width: 100%;
+  z-index: 1;
+}
+.k-blog-page {
+  height: 4417px;
+  position: relative;
+  overflow: hidden;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: var(--padding-mini) 0 0;
+  gap: var(--gap-77xl);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+  letter-spacing: normal;
+}
+@media screen and (max-width: 1050px) {
+  .main-frame {
+    padding-bottom: var(--padding-16xl);
+    box-sizing: border-box;
+  }
+  .texthover1,
+  .texthover3,
+  .texthover5 {
+    font-size: var(--font-size-7xl);
+  }
+  .navbar {
+    flex-wrap: wrap;
+  }
+  .k-blog-page {
+    height: auto;
+  }
+}
+@media screen and (max-width: 750px) {
+  .k-blog-page {
+    gap: var(--gap-77xl);
+  }
+}
+@media screen and (max-width: 450px) {
+  .main-frame {
+    padding-bottom: var(--padding-4xl);
+    box-sizing: border-box;
+  }
+  .body-btn19 {
+    font-size: var(--font-size-base);
+  }
+  .texthover1,
+  .texthover3,
+  .texthover5 {
+    font-size: var(--font-size-lgi);
+  }
+  .texthover-parent {
+    gap: var(--gap-53xl);
+  }
+  .eng {
+    font-size: var(--font-size-base);
+  }
+  .k-blog-page {
+    gap: var(--gap-77xl);
+  }
+}

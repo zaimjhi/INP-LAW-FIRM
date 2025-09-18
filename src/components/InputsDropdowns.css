@@ -1,0 +1,97 @@
+.attachment {
+  position: relative;
+  font-size: var(--body-text-1-size);
+}
+.system-icons {
+  height: 18px;
+  width: 18px;
+  overflow: hidden;
+  flex-shrink: 0;
+  min-height: 18px;
+}
+.imageattachmentjpg,
+.system-icons {
+  position: relative;
+}
+.text18 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--gap-5xs);
+}
+.system-icons1 {
+  height: 18px;
+  width: 18px;
+  position: relative;
+}
+.attachment1,
+.system-icons1,
+.system-icons2 {
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.attachment1 {
+  align-self: stretch;
+  height: 50px;
+  border-radius: var(--br-7xs);
+  background-color: var(--background);
+  border: 1px solid var(--disable);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--padding-xs);
+  gap: var(--gap-xl);
+}
+.system-icons2 {
+  width: 24px;
+  height: 24px;
+  position: relative;
+}
+.upload {
+  color: var(--secondary);
+}
+.drop-here-to-container,
+.max-size-5gb {
+  position: relative;
+}
+.message1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gap-xs);
+}
+.input-field10,
+.inputs-dropdowns11 {
+  align-self: stretch;
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.input-field10 {
+  border-radius: var(--br-7xs);
+  background-color: var(--background);
+  border: 1px dashed var(--disable);
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-xs) 0;
+  color: var(--primary-gray-600);
+}
+.inputs-dropdowns11 {
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-3xs);
+  text-align: left;
+  font-size: var(--tiny-text-size);
+  color: var(--text);
+  font-family: var(--body-text-1);
+}
+@media screen and (max-width: 450px) {
+  .attachment {
+    font-size: var(--font-size-base);
+  }
+}

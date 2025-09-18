@@ -1,0 +1,248 @@
+.our-another-associate1 {
+  margin: 0;
+  align-self: stretch;
+  height: 39px;
+  position: relative;
+  font-size: var(--heading42-size);
+  font-weight: 500;
+  font-family: inherit;
+  text-align: justify;
+  display: inline-block;
+  box-sizing: border-box;
+  padding-left: var(--padding-8xs);
+}
+.frame-child16 {
+  align-self: stretch;
+  height: 2px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.icon42 {
+  height: 16px;
+  width: 15px;
+  position: relative;
+}
+.happy-rayna-stephany5 {
+  flex: 1;
+  position: relative;
+  display: inline-block;
+  max-width: calc(100% - 31px);
+}
+.icon43 {
+  height: 7.3px;
+  width: 15px;
+  position: absolute;
+  margin: 0 !important;
+  top: calc(50% - 3.5px);
+  right: 0;
+}
+.icon-parent1 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 var(--padding-base) 0 0;
+  box-sizing: border-box;
+  position: relative;
+  gap: var(--gap-base);
+  max-width: 100%;
+}
+.lorem-ipsum-dolor11 {
+  height: 216px;
+  flex: 1;
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+}
+.descriptionframe,
+.profile-advocates5 {
+  display: flex;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.descriptionframe {
+  width: 380px;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0 var(--padding-10xs);
+  font-size: var(--tiny-text-size);
+  color: var(--color-black);
+}
+.profile-advocates5 {
+  align-self: stretch;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 0 var(--padding-12xs) var(--padding-10xs);
+  gap: var(--gap-7xs);
+}
+.frame-child17 {
+  align-self: stretch;
+  height: 2px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.icon44 {
+  height: 16px;
+  width: 15px;
+  position: relative;
+}
+.happy-rayna-stephany6 {
+  flex: 1;
+  position: relative;
+  display: inline-block;
+  max-width: calc(100% - 28px);
+}
+.icon45 {
+  height: 15px;
+  width: 7.3px;
+  position: absolute;
+  margin: 0 !important;
+  top: calc(50% - 7.5px);
+  right: 4.7px;
+  object-fit: contain;
+}
+.frame-child18,
+.profile-advocates6 {
+  align-self: stretch;
+  position: relative;
+}
+.profile-advocates6 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 var(--padding-xl) 0 var(--padding-12xs);
+  box-sizing: border-box;
+  gap: var(--gap-smi);
+  max-width: 100%;
+}
+.frame-child18 {
+  height: 2px;
+  background-color: var(--secondary);
+}
+.icon46 {
+  height: 16px;
+  width: 15px;
+  position: relative;
+}
+.happy-rayna-stephany7 {
+  flex: 1;
+  position: relative;
+  display: inline-block;
+  max-width: calc(100% - 28px);
+}
+.icon47 {
+  height: 15px;
+  width: 7.3px;
+  position: absolute;
+  margin: 0 !important;
+  top: calc(50% - 7.5px);
+  right: 4.7px;
+  object-fit: contain;
+}
+.frame-child19,
+.profile-advocates7 {
+  align-self: stretch;
+  position: relative;
+}
+.profile-advocates7 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 var(--padding-xl) 0 var(--padding-12xs);
+  box-sizing: border-box;
+  gap: var(--gap-smi);
+  max-width: 100%;
+}
+.frame-child19 {
+  height: 2px;
+  background-color: var(--secondary);
+}
+.icon48 {
+  height: 16px;
+  width: 15px;
+  position: relative;
+}
+.happy-rayna-stephany8 {
+  flex: 1;
+  position: relative;
+  display: inline-block;
+  max-width: calc(100% - 28px);
+}
+.icon49 {
+  height: 15px;
+  width: 7.3px;
+  position: absolute;
+  margin: 0 !important;
+  top: calc(50% - 7.5px);
+  right: 4.7px;
+  object-fit: contain;
+}
+.frame-child20,
+.profile-advocates8 {
+  align-self: stretch;
+  position: relative;
+}
+.profile-advocates8 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 var(--padding-xl) 0 var(--padding-12xs);
+  box-sizing: border-box;
+  gap: var(--gap-smi);
+  max-width: 100%;
+}
+.frame-child20 {
+  height: 2px;
+  background-color: var(--secondary);
+}
+.icon50 {
+  height: 16px;
+  width: 15px;
+  position: relative;
+}
+.happy-rayna-stephany9 {
+  flex: 1;
+  position: relative;
+  display: inline-block;
+  max-width: calc(100% - 28px);
+}
+.icon51 {
+  height: 15px;
+  width: 7.3px;
+  position: absolute;
+  margin: 0 !important;
+  top: calc(50% - 7.5px);
+  right: 4.7px;
+  object-fit: contain;
+}
+.our-another-associate-parent,
+.profile-advocates9 {
+  align-self: stretch;
+  display: flex;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.profile-advocates9 {
+  flex-direction: row;
+  align-items: center;
+  padding: 0 var(--padding-xl) 0 var(--padding-12xs);
+  position: relative;
+  gap: var(--gap-smi);
+}
+.our-another-associate-parent {
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 0 var(--padding-3xs) var(--padding-27xl);
+  gap: var(--gap-base);
+  flex-shrink: 0;
+  text-align: left;
+  font-size: var(--body-text-1-size);
+  color: var(--text);
+  font-family: var(--body-text-1);
+}

@@ -1,0 +1,96 @@
+.pt-jakarta-propertindo,
+.text-frame {
+  position: relative;
+  font-weight: 500;
+  display: inline-block;
+}
+.text-frame {
+  height: 39px;
+}
+.pt-jakarta-propertindo {
+  color: var(--text);
+  max-width: 100%;
+}
+.pt-jakarta-frame {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-20xl);
+  max-width: 100%;
+}
+.image-36-icon1 {
+  height: 71px;
+  width: 320px;
+  position: relative;
+  object-fit: cover;
+}
+.partners-frame {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  row-gap: 20px;
+  max-width: 100%;
+}
+.konsultan-hukum-perusahaan,
+.legal-drafting,
+.memberikan-pendapat-hukum,
+.negosiasi-dengan-mitra {
+  margin-bottom: 0;
+}
+.konsultan-hukum-perusahaan-re {
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  padding-left: var(--padding-8xl);
+}
+.konsultan-hukum-perusahaan-container {
+  width: 886px;
+  height: 144px;
+  position: relative;
+  font-size: var(--body-text-1-size);
+  color: var(--text);
+  display: inline-block;
+  max-width: 100%;
+}
+.client {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: var(--gap-5xl);
+  max-width: 100%;
+  text-align: left;
+  font-size: var(--heading42-size);
+  color: var(--primary);
+  font-family: var(--body-text-1);
+}
+@media screen and (max-width: 1050px) {
+  .pt-jakarta-propertindo,
+  .text-frame {
+    font-size: var(--font-size-7xl);
+  }
+  .partners-frame {
+    flex-wrap: wrap;
+  }
+}
+@media screen and (max-width: 750px) {
+  .pt-jakarta-frame {
+    flex-wrap: wrap;
+    gap: var(--gap-20xl);
+    min-width: 100%;
+  }
+}
+@media screen and (max-width: 450px) {
+  .pt-jakarta-propertindo,
+  .text-frame {
+    font-size: var(--font-size-lgi);
+  }
+  .konsultan-hukum-perusahaan-container {
+    font-size: var(--font-size-base);
+  }
+}

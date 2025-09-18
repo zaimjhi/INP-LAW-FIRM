@@ -1,0 +1,91 @@
+.field-text-goes7,
+.title10 {
+  position: relative;
+}
+.input-field11 {
+  align-self: stretch;
+  border-radius: var(--br-7xs);
+  background-color: var(--background);
+  border: 1px solid var(--disable);
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: var(--padding-base) var(--padding-xs);
+  font-size: var(--tiny-text-size);
+}
+.inputs-dropdowns12,
+.inputs-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.inputs-dropdowns12 {
+  align-self: stretch;
+  gap: var(--gap-3xs);
+}
+.inputs-group {
+  height: 364px;
+  width: 608px;
+  gap: var(--gap-11xl);
+  min-width: 608px;
+  max-width: 100%;
+}
+.pexels-katrin-bolovtsova-60774-icon1 {
+  align-self: stretch;
+  height: 326px;
+  position: relative;
+  border-radius: var(--br-xl);
+  max-width: 100%;
+  overflow: hidden;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+.frame-dropdowns,
+.main-frame1 {
+  display: flex;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+.main-frame1 {
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0 0 var(--padding-9xs);
+  box-sizing: border-box;
+  min-width: 416px;
+}
+.frame-dropdowns {
+  width: 1280px;
+  flex-direction: row;
+  align-items: flex-end;
+  gap: var(--gap-13xl);
+  text-align: left;
+  font-size: var(--body-text-1-size);
+  color: var(--text);
+  font-family: var(--body-text-1);
+}
+@media screen and (max-width: 1050px) {
+  .inputs-group {
+    flex: 1;
+  }
+  .frame-dropdowns {
+    flex-wrap: wrap;
+  }
+}
+@media screen and (max-width: 750px) {
+  .inputs-group,
+  .main-frame1 {
+    min-width: 100%;
+  }
+  .frame-dropdowns {
+    gap: var(--gap-13xl);
+  }
+}
+@media screen and (max-width: 450px) {
+  .title10 {
+    font-size: var(--font-size-base);
+  }
+}

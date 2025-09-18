@@ -1,0 +1,47 @@
+.image-70-icon {
+  align-self: stretch;
+  position: relative;
+  border-radius: var(--br-3xs);
+  max-width: 100%;
+  overflow: hidden;
+  max-height: 100%;
+  object-fit: cover;
+}
+.blank-line,
+.blank-line1,
+.fusce-velit-urna,
+.lorem-ipsum-dolor3,
+.nam-in-pharetra {
+  margin: 0;
+}
+.lorem-ipsum-dolor-container {
+  align-self: stretch;
+  position: relative;
+}
+.background-rectangle1,
+.get-to-know-page1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.background-rectangle1 {
+  align-self: stretch;
+  align-items: flex-start;
+  padding: 0 var(--padding-3xs);
+  gap: var(--gap-lg);
+  text-align: justify;
+  font-size: var(--body-text-1-size);
+  color: var(--color-black);
+  font-family: var(--body-text-1);
+}
+.get-to-know-page1 {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  align-items: center;
+  gap: var(--gap-36xl);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+  letter-spacing: normal;
+}

@@ -1,0 +1,110 @@
+.logo-1-icon1 {
+  height: 43px;
+  width: 256px;
+  position: relative;
+  object-fit: contain;
+}
+.p-t-jakarta {
+  height: 39px;
+  position: relative;
+  font-weight: 500;
+  display: inline-block;
+}
+.texthover16 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-11xs) 0 0;
+}
+.texthover18 {
+  height: 39px;
+  position: relative;
+  font-weight: 500;
+  display: inline-block;
+}
+.texthover17 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-12xs) 0 0;
+}
+.texthover20 {
+  position: relative;
+  font-weight: 500;
+}
+.text-hover,
+.texthover19 {
+  display: flex;
+  flex-direction: row;
+}
+.texthover19 {
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-10xs) 0 0;
+}
+.text-hover {
+  width: 455px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-53xl);
+  max-width: 100%;
+}
+.icon29 {
+  height: 20px;
+  width: 20px;
+}
+.eng1,
+.icon29,
+.icon30 {
+  position: relative;
+}
+.icon30 {
+  height: 6px;
+  width: 12px;
+}
+.chng-leng-btn3,
+.navbar7 {
+  display: flex;
+  flex-direction: row;
+}
+.chng-leng-btn3 {
+  border-radius: var(--br-113xl);
+  border: 2px solid var(--primary);
+  align-items: center;
+  justify-content: flex-start;
+  padding: var(--padding-3xs) var(--padding-3xl) var(--padding-3xs)
+    var(--padding-lg);
+  gap: var(--gap-xs);
+  font-size: var(--body-text-1-size);
+  color: var(--primary);
+}
+.navbar7 {
+  align-self: stretch;
+  background-color: var(--background);
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: var(--padding-19xl) var(--padding-18xl);
+  box-sizing: border-box;
+  gap: var(--gap-xl);
+  top: 0;
+  z-index: 99;
+  position: sticky;
+  max-width: 100%;
+  text-align: left;
+  font-size: var(--heading42-size);
+  color: var(--text);
+  font-family: var(--body-text-1);
+}
+@media screen and (max-width: 1050px) {
+  .text-hover {
+    display: none;
+  }
+}
+@media screen and (max-width: 450px) {
+  .text-hover {
+    gap: var(--gap-53xl);
+  }
+}

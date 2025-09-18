@@ -1,0 +1,66 @@
+.client-frame,
+.pt-jakarta-propertindo1 {
+  position: relative;
+  font-weight: 500;
+  display: inline-block;
+}
+.client-frame {
+  height: 39px;
+}
+.pt-jakarta-propertindo1 {
+  color: var(--text);
+  max-width: 100%;
+}
+.footer-frame2 {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-21xl);
+  min-width: 422px;
+  max-width: 100%;
+}
+.image-36-icon2 {
+  height: 71px;
+  width: 320px;
+  position: relative;
+  object-fit: cover;
+}
+.client1 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0;
+  box-sizing: border-box;
+  row-gap: 20px;
+  max-width: 100%;
+  text-align: left;
+  font-size: var(--heading42-size);
+  color: var(--primary);
+  font-family: var(--body-text-1);
+}
+@media screen and (max-width: 1050px) {
+  .client-frame,
+  .pt-jakarta-propertindo1 {
+    font-size: var(--font-size-7xl);
+  }
+  .client1 {
+    flex-wrap: wrap;
+  }
+}
+@media screen and (max-width: 750px) {
+  .footer-frame2 {
+    flex-wrap: wrap;
+    gap: var(--gap-21xl);
+    min-width: 100%;
+  }
+}
+@media screen and (max-width: 450px) {
+  .client-frame,
+  .pt-jakarta-propertindo1 {
+    font-size: var(--font-size-lgi);
+  }
+}

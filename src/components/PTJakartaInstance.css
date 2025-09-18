@@ -1,0 +1,396 @@
+.image-container {
+  align-self: stretch;
+  height: 3px;
+  background-color: var(--secondary);
+}
+.icon-container2,
+.image-container {
+  position: relative;
+}
+.pt-jakarta-propertindo2 {
+  flex: 1;
+  position: relative;
+  color: var(--text);
+  display: inline-block;
+  min-width: 242px;
+}
+.p-t-jakarta-frame {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 var(--padding-7xs) 0 0;
+  gap: var(--gap-3xs);
+}
+.image-36-icon4 {
+  height: 39px;
+  width: 169px;
+  position: relative;
+  object-fit: cover;
+}
+.image-36-wrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 var(--padding-19xl) 0 var(--padding-18xl);
+}
+.konsultan-hukum-perusahaan1,
+.legal-drafting1,
+.memberikan-pendapat-hukum1,
+.negosiasi-dengan-mitra1 {
+  margin-bottom: 0;
+}
+.konsultan-hukum-perusahaan-re1 {
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  padding-left: var(--padding-xl);
+}
+.konsultan-hukum-perusahaan-container1 {
+  height: 162px;
+  flex: 1;
+  position: relative;
+  display: inline-block;
+}
+.client2,
+.second-frame {
+  align-self: stretch;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.second-frame {
+  flex-direction: row;
+  padding: 0 0 0 var(--padding-18xl);
+  font-size: var(--tiny-text-size);
+  color: var(--text);
+}
+.client2 {
+  flex-direction: column;
+  gap: var(--gap-5xs);
+}
+.image-container1 {
+  align-self: stretch;
+  height: 3px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.text-group {
+  position: relative;
+}
+.pt-jakarta-propertindo3 {
+  flex: 1;
+  position: relative;
+  color: var(--text);
+  display: inline-block;
+  min-width: 183px;
+}
+.client3,
+.frame-f {
+  display: flex;
+  flex-direction: row;
+}
+.frame-f {
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0;
+  gap: var(--gap-3xs);
+}
+.client3 {
+  align-self: stretch;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-11xs) 0 0;
+}
+.image-container2 {
+  align-self: stretch;
+  height: 3px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.div19 {
+  position: relative;
+}
+.pt-jakarta-propertindo4 {
+  flex: 1;
+  position: relative;
+  color: var(--text);
+  display: inline-block;
+  min-width: 215px;
+}
+.client4,
+.parent1 {
+  display: flex;
+  flex-direction: row;
+}
+.parent1 {
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0;
+  gap: var(--gap-3xs);
+}
+.client4 {
+  align-self: stretch;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-11xs) 0 0;
+}
+.image-container3 {
+  align-self: stretch;
+  height: 3px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.div20 {
+  position: relative;
+}
+.pt-jakarta-propertindo5 {
+  flex: 1;
+  position: relative;
+  color: var(--text);
+  display: inline-block;
+  min-width: 133px;
+}
+.client5,
+.parent2 {
+  display: flex;
+  flex-direction: row;
+}
+.parent2 {
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0;
+  gap: var(--gap-3xs);
+}
+.client5 {
+  align-self: stretch;
+  align-items: center;
+  justify-content: center;
+}
+.image-container4 {
+  align-self: stretch;
+  height: 3px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.div21 {
+  position: relative;
+}
+.pt-jakarta-propertindo6 {
+  flex: 1;
+  position: relative;
+  color: var(--text);
+  display: inline-block;
+  min-width: 221px;
+}
+.client6,
+.parent3 {
+  display: flex;
+  flex-direction: row;
+}
+.parent3 {
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0;
+  gap: var(--gap-3xs);
+}
+.client6 {
+  align-self: stretch;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-11xs) 0 0;
+}
+.image-container5 {
+  align-self: stretch;
+  height: 3px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.div22 {
+  position: relative;
+}
+.pt-jakarta-propertindo7 {
+  flex: 1;
+  position: relative;
+  color: var(--text);
+  display: inline-block;
+  min-width: 242px;
+}
+.client7,
+.parent4 {
+  display: flex;
+  flex-direction: row;
+}
+.parent4 {
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-3xs);
+}
+.client7 {
+  align-self: stretch;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-12xs) 0 0;
+}
+.image-container6 {
+  align-self: stretch;
+  height: 3px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.div23 {
+  position: relative;
+}
+.pt-jakarta-propertindo8 {
+  flex: 1;
+  position: relative;
+  color: var(--text);
+  display: inline-block;
+  min-width: 242px;
+}
+.client8,
+.parent5 {
+  display: flex;
+  flex-direction: row;
+}
+.parent5 {
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0;
+  gap: var(--gap-3xs);
+}
+.client8 {
+  align-self: stretch;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-11xs) 0 0;
+}
+.image-container7 {
+  align-self: stretch;
+  height: 3px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.div24 {
+  position: relative;
+}
+.pt-jakarta-propertindo9 {
+  flex: 1;
+  position: relative;
+  color: var(--text);
+  display: inline-block;
+  min-width: 187px;
+}
+.client9,
+.parent6 {
+  display: flex;
+  flex-direction: row;
+}
+.parent6 {
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-3xs);
+}
+.client9 {
+  align-self: stretch;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-12xs) 0 0;
+}
+.image-container8 {
+  align-self: stretch;
+  height: 3px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.div25 {
+  position: relative;
+}
+.pt-jakarta-propertindo10 {
+  flex: 1;
+  position: relative;
+  color: var(--text);
+  display: inline-block;
+  min-width: 242px;
+}
+.client10,
+.parent7 {
+  display: flex;
+  flex-direction: row;
+}
+.parent7 {
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-3xs);
+}
+.client10 {
+  align-self: stretch;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-12xs) 0 0;
+}
+.image-container9 {
+  align-self: stretch;
+  height: 3px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.div26 {
+  position: relative;
+}
+.pt-jakarta-propertindo11 {
+  flex: 1;
+  position: relative;
+  color: var(--text);
+  display: inline-block;
+  min-width: 180px;
+}
+.parent8 {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0;
+  gap: var(--gap-3xs);
+}
+.client11,
+.p-t-jakarta-instance {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-7xs) 0 0;
+}
+.p-t-jakarta-instance {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 var(--padding-2xs) 0 var(--padding-4xs);
+  gap: var(--gap-6xl);
+  text-align: left;
+  font-size: var(--body-text-1-size);
+  color: var(--primary);
+  font-family: var(--body-text-1);
+}

@@ -1,0 +1,104 @@
+.logo-1-icon {
+  height: 43px;
+  width: 256px;
+  position: relative;
+  object-fit: cover;
+}
+.frame-content {
+  cursor: pointer;
+  text-decoration: none;
+  height: 39px;
+  position: relative;
+  font-weight: 500;
+  color: inherit;
+  display: inline-block;
+}
+.texthover11 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-11xs) 0 0;
+}
+.texthover13 {
+  cursor: pointer;
+  text-decoration: none;
+  height: 39px;
+  position: relative;
+  font-weight: 500;
+  color: inherit;
+  display: inline-block;
+}
+.texthover12 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-12xs) 0 0;
+}
+.texthover15 {
+  cursor: pointer;
+  text-decoration: none;
+  position: relative;
+  font-weight: 500;
+  color: inherit;
+}
+.frame-navbar,
+.texthover14 {
+  display: flex;
+  flex-direction: row;
+}
+.texthover14 {
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-10xs) 0 0;
+}
+.frame-navbar {
+  width: 455px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-53xl);
+  max-width: 100%;
+}
+.chng-leng-btn2 {
+  height: 44px;
+  width: 141px;
+}
+.navbar-logo-frame,
+.navbar6 {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.navbar6 {
+  flex: 1;
+  background-color: var(--background);
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  justify-content: space-between;
+  padding: var(--padding-19xl) var(--padding-18xl);
+  gap: var(--gap-xl);
+  text-align: left;
+  font-size: var(--heading42-size);
+  color: var(--text);
+  font-family: var(--body-text-1);
+}
+.navbar-logo-frame {
+  align-self: stretch;
+  justify-content: flex-start;
+  padding: 0 0 var(--padding-9xs);
+  position: sticky;
+  top: 0;
+  z-index: 99;
+}
+@media screen and (max-width: 1050px) {
+  .frame-navbar {
+    display: none;
+  }
+}
+@media screen and (max-width: 450px) {
+  .frame-navbar {
+    gap: var(--gap-53xl);
+  }
+}

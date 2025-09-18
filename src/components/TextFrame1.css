@@ -1,0 +1,248 @@
+.blog,
+.blog1 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: inline-block;
+}
+.blog {
+  margin: 0;
+  font-size: inherit;
+  font-weight: 600;
+  font-family: inherit;
+  width: 100%;
+  -webkit-text-stroke: 1px rgba(171, 111, 103, 0.2);
+  height: 100%;
+}
+.blog1 {
+  font-size: var(--body-text-1-size);
+  color: var(--text);
+  width: 42px;
+  z-index: 1;
+}
+.first-blog {
+  height: 49px;
+  width: 199px;
+  position: relative;
+}
+.put-the-title {
+  margin: 0;
+  align-self: stretch;
+  height: 152px;
+  position: relative;
+  font-size: inherit;
+  font-weight: 400;
+  font-family: inherit;
+  display: inline-block;
+}
+.icon40 {
+  height: 21px;
+  width: 18px;
+}
+.february-20244,
+.icon40 {
+  position: relative;
+}
+.content-frame1,
+.february-text {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.content-frame1 {
+  flex-direction: row;
+  gap: var(--gap-xs);
+  font-size: var(--body-text-1-size);
+  color: var(--secondary);
+  font-family: var(--body-text-1);
+}
+.february-text {
+  align-self: stretch;
+  flex-direction: column;
+  gap: var(--gap-lgi);
+  font-size: var(--heading21-size);
+  font-family: var(--heading1);
+}
+.lorem-ipsum-dolor10 {
+  height: 240px;
+  color: var(--color-black);
+}
+.fusce-sit-amet4,
+.fusce-sit-amet5,
+.lorem-ipsum-dolor10,
+.some-sub-title4 {
+  align-self: stretch;
+  position: relative;
+  display: inline-block;
+}
+.some-sub-title4 {
+  margin: 0;
+  height: 49px;
+  font-size: var(--heading31-size);
+  font-weight: 600;
+  font-family: inherit;
+  color: var(--text);
+}
+.fusce-sit-amet4,
+.fusce-sit-amet5 {
+  height: 240px;
+}
+.pexels-mikhail-nilov-8730998-1-icon3 {
+  align-self: stretch;
+  height: 372px;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+.in-hac-habitasse3 {
+  align-self: stretch;
+  height: 144px;
+  position: relative;
+  display: inline-block;
+}
+.blog-card-icon {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-11xl);
+  color: var(--color-black);
+}
+.donec-eget-elit1,
+.some-sub-title5 {
+  align-self: stretch;
+  position: relative;
+  display: inline-block;
+}
+.some-sub-title5 {
+  margin: 0;
+  height: 49px;
+  font-size: inherit;
+  font-weight: 600;
+  font-family: inherit;
+}
+.donec-eget-elit1 {
+  height: 168px;
+  font-size: var(--body-text-1-size);
+  color: var(--color-black);
+}
+.text-button-instance1 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-5xl);
+}
+.duis-tellus-lacus {
+  align-self: stretch;
+  height: 192px;
+  position: relative;
+  font-size: var(--body-text-1-size);
+  color: var(--color-black);
+  display: inline-block;
+}
+.icon-vector1,
+.text-frame2,
+.third-blog {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.third-blog {
+  align-self: stretch;
+  flex-direction: column;
+  gap: var(--gap-11xl);
+  font-size: var(--heading31-size);
+}
+.icon-vector1,
+.text-frame2 {
+  max-width: 100%;
+}
+.icon-vector1 {
+  flex: 1;
+  flex-direction: column;
+  gap: var(--gap-45xl);
+  min-width: 624px;
+  text-align: justify;
+  font-size: var(--body-text-1-size);
+  color: var(--text);
+}
+.text-frame2 {
+  width: 1320px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  padding: 0 var(--padding-xl);
+  box-sizing: border-box;
+  gap: var(--gap-102xl);
+  flex-shrink: 0;
+  text-align: left;
+  font-size: var(--heading31-size);
+  color: transparent;
+  font-family: var(--body-text-1);
+}
+@media screen and (max-width: 1200px) {
+  .text-frame2 {
+    gap: var(--gap-102xl);
+  }
+}
+@media screen and (max-width: 1050px) {
+  .blog {
+    font-size: var(--heading42-size);
+  }
+  .put-the-title {
+    font-size: var(--font-size-32xl);
+  }
+  .some-sub-title4,
+  .some-sub-title5 {
+    font-size: var(--heading42-size);
+  }
+  .icon-vector1 {
+    gap: var(--gap-45xl);
+  }
+}
+@media screen and (max-width: 750px) {
+  .icon-vector1 {
+    gap: var(--gap-45xl);
+    min-width: 100%;
+  }
+  .text-frame2 {
+    gap: var(--gap-102xl);
+  }
+}
+@media screen and (max-width: 450px) {
+  .blog {
+    font-size: var(--font-size-5xl);
+  }
+  .blog1 {
+    font-size: var(--font-size-base);
+  }
+  .put-the-title {
+    font-size: var(--font-size-19xl);
+  }
+  .february-20244,
+  .lorem-ipsum-dolor10 {
+    font-size: var(--font-size-base);
+  }
+  .some-sub-title4 {
+    font-size: var(--font-size-5xl);
+  }
+  .fusce-sit-amet4,
+  .fusce-sit-amet5,
+  .in-hac-habitasse3 {
+    font-size: var(--font-size-base);
+  }
+  .some-sub-title5 {
+    font-size: var(--font-size-5xl);
+  }
+  .donec-eget-elit1,
+  .duis-tellus-lacus {
+    font-size: var(--font-size-base);
+  }
+  .text-frame2 {
+    gap: var(--gap-102xl);
+  }
+}

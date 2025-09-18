@@ -1,0 +1,133 @@
+.get-to-know1,
+.get-to-know2 {
+  position: relative;
+  display: inline-block;
+}
+.get-to-know1 {
+  margin: 0;
+  height: 49px;
+  font-size: inherit;
+  font-weight: 600;
+  font-family: inherit;
+  -webkit-text-stroke: 1px rgba(171, 111, 103, 0.2);
+}
+.get-to-know2 {
+  width: 162px;
+  font-size: var(--body-text-1-size);
+  color: var(--text);
+  flex-shrink: 0;
+  z-index: 1;
+  margin-left: -162px;
+}
+.imran-nating-s-h-m-h {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.founder-and-managing,
+.imran-nating-sh4 {
+  align-self: stretch;
+  position: relative;
+  display: inline-block;
+}
+.imran-nating-sh4 {
+  margin: 0;
+  height: 98px;
+  font-size: inherit;
+  font-weight: 400;
+  font-family: inherit;
+}
+.founder-and-managing {
+  height: 48px;
+  font-size: var(--body-text-1-size);
+  font-family: var(--body-text-1);
+  color: var(--color-black);
+}
+.information-frame {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-12xl);
+}
+.blank-line4,
+.blank-line5,
+.blank-line6,
+.blank-line7,
+.fusce-velit-urna1,
+.lorem-ipsum-dolor7,
+.nam-in-pharetra1,
+.sed-et-pretium,
+.suspendisse-hendrerit-eros {
+  margin: 0;
+}
+.lorem-ipsum-dolor-container1 {
+  align-self: stretch;
+  position: relative;
+  font-size: var(--body-text-1-size);
+  font-family: var(--body-text-1);
+  color: var(--color-black);
+}
+.logo-in-footer {
+  position: absolute;
+  top: 0;
+  left: 316px;
+  width: 964px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: var(--gap-519xl);
+  max-width: 100%;
+  text-align: justify;
+  font-size: var(--heading1-size);
+  color: var(--text);
+  font-family: var(--heading1);
+}
+.image-70-icon5 {
+  position: absolute;
+  top: 224px;
+  left: 316px;
+  border-radius: var(--br-xl);
+  width: 960px;
+  height: 444px;
+  object-fit: cover;
+}
+.get-to-know-text {
+  height: 1699px;
+  flex: 1;
+  position: relative;
+  max-width: 100%;
+  text-align: left;
+  font-size: var(--heading31-size);
+  color: transparent;
+  font-family: var(--body-text-1);
+}
+@media screen and (max-width: 1000px) {
+  .get-to-know1 {
+    font-size: var(--heading42-size);
+  }
+  .imran-nating-sh4 {
+    font-size: var(--font-size-22xl);
+  }
+}
+@media screen and (max-width: 450px) {
+  .get-to-know1 {
+    font-size: var(--font-size-5xl);
+  }
+  .get-to-know2 {
+    font-size: var(--font-size-base);
+  }
+  .imran-nating-sh4 {
+    font-size: var(--font-size-6xl);
+  }
+  .founder-and-managing,
+  .lorem-ipsum-dolor-container1 {
+    font-size: var(--font-size-base);
+  }
+}

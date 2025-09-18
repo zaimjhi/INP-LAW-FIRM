@@ -1,0 +1,100 @@
+.image-25-icon8 {
+  border-radius: var(--br-xl);
+  max-width: 100%;
+  overflow: hidden;
+  max-height: 100%;
+  object-fit: cover;
+}
+.blog-title-goes7,
+.image-25-icon8 {
+  align-self: stretch;
+  position: relative;
+}
+.icon53 {
+  height: 16px;
+  width: 14px;
+  position: relative;
+}
+.february-20245 {
+  width: 158px;
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.icon-parent2 {
+  width: 169px;
+  flex-direction: row;
+  padding: 0;
+  box-sizing: border-box;
+  gap: var(--gap-6xs);
+}
+.blog-title-goes-here-parent2,
+.frame-wrapper5,
+.icon-parent2 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.frame-wrapper5 {
+  flex-direction: row;
+  padding: 0 var(--padding-10xs);
+  font-size: var(--tiny-text-size);
+  color: var(--secondary);
+}
+.blog-title-goes-here-parent2 {
+  align-self: stretch;
+  flex-direction: column;
+  gap: var(--gap-5xs);
+  font-size: var(--body-text-1-size);
+}
+.lorem-ipsum-dolor12 {
+  align-self: stretch;
+  height: 54px;
+  position: relative;
+  display: inline-block;
+}
+.tiny-btn12 {
+  position: relative;
+}
+.text-button16 {
+  width: 114px;
+  border-radius: var(--br-31xl);
+  border: 2px solid var(--primary);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-5xs) var(--padding-2xs) var(--padding-5xs)
+    var(--padding-sm);
+  text-align: left;
+  color: var(--primary);
+}
+.blog-card5,
+.frame-parent19 {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.frame-parent19 {
+  align-self: stretch;
+  align-items: flex-end;
+  padding: 0 var(--padding-4xs);
+  gap: var(--gap-mini);
+}
+.blog-card5 {
+  flex: 0.9488;
+  border-radius: var(--br-7xl);
+  border: 2px solid var(--secondary);
+  box-sizing: border-box;
+  overflow: hidden;
+  align-items: center;
+  padding: var(--padding-2xs) var(--padding-4xs) var(--padding-6xl)
+    var(--padding-5xs);
+  gap: var(--gap-5xs);
+  max-width: 100%;
+  text-align: justify;
+  font-size: var(--tiny-text-size);
+  color: var(--color-black);
+  font-family: var(--body-text-1);
+}

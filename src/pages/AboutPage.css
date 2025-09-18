@@ -1,0 +1,49 @@
+.frame-child11 {
+  height: 38.1px;
+  width: 227px;
+  position: relative;
+  object-fit: cover;
+}
+.icon9 {
+  height: 21px;
+  width: 31px;
+  position: relative;
+}
+.frame-group {
+  flex: 1;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: var(--padding-smi) var(--padding-3xs);
+  box-sizing: border-box;
+  gap: var(--gap-xl);
+  max-width: 100%;
+}
+.about-page,
+.frame-group,
+.navbar1 {
+  display: flex;
+  align-items: center;
+}
+.navbar1 {
+  align-self: stretch;
+  background-color: var(--white);
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  flex-direction: row;
+  justify-content: center;
+  top: 0;
+  z-index: 99;
+  position: sticky;
+  max-width: 100%;
+}
+.about-page {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: var(--gap-14xl);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+  letter-spacing: normal;
+}

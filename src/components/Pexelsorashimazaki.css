@@ -1,0 +1,313 @@
+.slideshow-icon {
+  align-self: stretch;
+  height: 421px;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+.body-btn22 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: var(--padding-10xs) 0 0;
+  box-sizing: border-box;
+  min-width: 408px;
+  max-width: 100%;
+}
+.our-firm-is,
+.our-practice-area {
+  position: relative;
+  display: inline-block;
+}
+.our-practice-area {
+  margin: 0;
+  height: 48px;
+  font-size: inherit;
+  font-weight: 400;
+  font-family: inherit;
+  max-width: 100%;
+}
+.our-firm-is {
+  align-self: stretch;
+  height: 72px;
+  font-size: var(--body-text-1-size);
+  font-family: var(--body-text-1);
+  color: var(--color-black);
+  text-align: justify;
+}
+.bankruptcy-and-postponement,
+.text-body-button {
+  height: 38px;
+  position: relative;
+  display: inline-block;
+}
+.bankruptcy-and-postponement {
+  height: 48px;
+  flex: 1;
+  font-size: var(--body-text-1-size);
+  font-family: var(--body-text-1);
+  color: var(--color-black);
+  text-align: justify;
+  min-width: 362px;
+  max-width: 100%;
+}
+.frame-card-advocate {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 0 var(--padding-8xs);
+  box-sizing: border-box;
+  gap: var(--gap-13xl);
+  max-width: 100%;
+}
+.advocate-card1 {
+  align-self: stretch;
+  height: 1px;
+  position: relative;
+  background-color: var(--color-gainsboro);
+}
+.advocate-card3 {
+  height: 38px;
+  position: relative;
+  display: inline-block;
+}
+.commercial-litigation {
+  align-self: stretch;
+  position: relative;
+}
+.advocate-card2,
+.commercial-litigation-real-est {
+  display: flex;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.commercial-litigation-real-est {
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0 0 var(--padding-9xs);
+  min-width: 362px;
+  text-align: justify;
+  font-size: var(--body-text-1-size);
+  color: var(--color-black);
+  font-family: var(--body-text-1);
+}
+.advocate-card2 {
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-end;
+  padding: 0 0 var(--padding-8xs);
+  gap: var(--gap-7xl);
+}
+.advocate-card4 {
+  align-self: stretch;
+  height: 1px;
+  position: relative;
+  background-color: var(--color-gainsboro);
+}
+.div8 {
+  height: 38px;
+  position: relative;
+  display: inline-block;
+}
+.real-estate {
+  align-self: stretch;
+  position: relative;
+}
+.advocate-card5,
+.real-estate-property-wrapper {
+  display: flex;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.real-estate-property-wrapper {
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0 0 var(--padding-9xs);
+  min-width: 362px;
+  text-align: justify;
+  font-size: var(--body-text-1-size);
+  color: var(--color-black);
+  font-family: var(--body-text-1);
+}
+.advocate-card5 {
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-end;
+  padding: 0 0 var(--padding-8xs);
+  gap: var(--gap-8xl);
+}
+.advocate-card6 {
+  align-self: stretch;
+  height: 1px;
+  position: relative;
+  background-color: var(--color-gainsboro);
+}
+.div9 {
+  height: 38px;
+  position: relative;
+  display: inline-block;
+}
+.company-commercial-issues {
+  align-self: stretch;
+  position: relative;
+}
+.advocate-card7,
+.company-commercial-issues-wrapper {
+  display: flex;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+.company-commercial-issues-wrapper {
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0 0 var(--padding-9xs);
+  box-sizing: border-box;
+  min-width: 362px;
+  text-align: justify;
+  font-size: var(--body-text-1-size);
+  color: var(--color-black);
+  font-family: var(--body-text-1);
+}
+.advocate-card7 {
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-end;
+  gap: var(--gap-7xl);
+}
+.real-estate-property-company-c {
+  align-self: stretch;
+  flex-direction: column;
+  gap: var(--gap-xs);
+  font-size: var(--heading42-size);
+}
+.logo,
+.pexelsorashimazaki1,
+.real-estate-property-company-c {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+.logo {
+  width: 601px;
+  flex-direction: column;
+  gap: var(--gap-11xl);
+  min-width: 601px;
+}
+.pexelsorashimazaki1 {
+  align-self: stretch;
+  flex-direction: row;
+  gap: var(--gap-30xl);
+  text-align: left;
+  font-size: var(--heading31-size);
+  color: var(--text);
+  font-family: var(--heading1);
+}
+@media screen and (max-width: 1125px) {
+  .logo {
+    flex: 1;
+  }
+  .pexelsorashimazaki1 {
+    flex-wrap: wrap;
+  }
+}
+@media screen and (max-width: 800px) {
+  .body-btn22 {
+    min-width: 100%;
+  }
+  .our-practice-area {
+    font-size: var(--heading42-size);
+  }
+  .text-body-button {
+    font-size: var(--font-size-7xl);
+    width: 100%;
+    height: 12px;
+  }
+  .frame-card-advocate {
+    flex-wrap: wrap;
+    gap: var(--gap-13xl);
+  }
+  .advocate-card3 {
+    font-size: var(--font-size-7xl);
+    width: 100%;
+    height: 18px;
+  }
+  .advocate-card2 {
+    flex-wrap: wrap;
+  }
+  .div8 {
+    font-size: var(--font-size-7xl);
+    width: 100%;
+    height: 17px;
+  }
+  .advocate-card5 {
+    flex-wrap: wrap;
+  }
+  .div9 {
+    font-size: var(--font-size-7xl);
+    width: 100%;
+    height: 18px;
+  }
+  .advocate-card7 {
+    flex-wrap: wrap;
+  }
+  .logo {
+    min-width: 100%;
+  }
+  .pexelsorashimazaki1 {
+    gap: var(--gap-30xl);
+  }
+}
+@media screen and (max-width: 450px) {
+  .our-practice-area {
+    font-size: var(--font-size-5xl);
+  }
+  .our-firm-is {
+    font-size: var(--font-size-base);
+  }
+  .text-body-button {
+    font-size: var(--font-size-lgi);
+  }
+  .bankruptcy-and-postponement {
+    font-size: var(--font-size-base);
+    min-width: 100%;
+  }
+  .advocate-card3 {
+    font-size: var(--font-size-lgi);
+  }
+  .commercial-litigation {
+    font-size: var(--font-size-base);
+  }
+  .commercial-litigation-real-est {
+    min-width: 100%;
+  }
+  .div8 {
+    font-size: var(--font-size-lgi);
+  }
+  .real-estate {
+    font-size: var(--font-size-base);
+  }
+  .real-estate-property-wrapper {
+    min-width: 100%;
+  }
+  .div9 {
+    font-size: var(--font-size-lgi);
+  }
+  .company-commercial-issues {
+    font-size: var(--font-size-base);
+  }
+  .company-commercial-issues-wrapper {
+    min-width: 100%;
+  }
+}

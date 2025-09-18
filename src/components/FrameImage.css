@@ -1,0 +1,290 @@
+.navbar-item {
+  height: 43px;
+  width: 256px;
+  position: relative;
+  object-fit: cover;
+}
+.frame-set {
+  cursor: pointer;
+  text-decoration: none;
+  height: 39px;
+  position: relative;
+  font-weight: 500;
+  color: inherit;
+  display: inline-block;
+}
+.texthover6 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-11xs) 0 0;
+}
+.texthover8 {
+  cursor: pointer;
+  text-decoration: none;
+  height: 39px;
+  position: relative;
+  font-weight: 500;
+  color: inherit;
+  display: inline-block;
+}
+.texthover7 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-12xs) 0 0;
+}
+.texthover10 {
+  cursor: pointer;
+  text-decoration: none;
+  position: relative;
+  font-weight: 500;
+  color: inherit;
+}
+.text-block1,
+.texthover9 {
+  display: flex;
+  flex-direction: row;
+}
+.texthover9 {
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-10xs) 0 0;
+}
+.text-block1 {
+  margin: 0;
+  width: 455px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-53xl);
+  max-width: 100%;
+  text-align: left;
+  font-size: var(--heading42-size);
+  color: var(--background);
+  font-family: var(--body-text-1);
+}
+.chng-leng-btn1 {
+  height: 44px;
+  width: 141px;
+}
+.navbar5 {
+  align-self: stretch;
+  backdrop-filter: blur(9.8px);
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: var(--padding-19xl) var(--padding-18xl);
+  box-sizing: border-box;
+  gap: var(--gap-xl);
+  max-width: 100%;
+  z-index: 1;
+}
+.bankruptcy-icon,
+.body-btn-icon {
+  position: absolute;
+  margin: 0 !important;
+}
+.bankruptcy-icon {
+  height: 100%;
+  width: 100%;
+  top: 0;
+  right: -0.5px;
+  bottom: 0;
+  left: 0.5px;
+  border-radius: 0 0 var(--br-31xl) var(--br-31xl);
+  max-width: 100%;
+  overflow: hidden;
+  max-height: 100%;
+  object-fit: cover;
+}
+.body-btn-icon {
+  height: 148.1px;
+  width: 149.2px;
+  right: 5.3px;
+  bottom: -86.1px;
+  object-fit: contain;
+  z-index: 1;
+}
+.experienced-lawyers-are {
+  margin: 0;
+  flex: 1;
+  position: relative;
+  font-size: inherit;
+  line-height: 94px;
+  font-weight: 400;
+  font-family: inherit;
+  display: inline-block;
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  min-height: 196px;
+  max-width: 100%;
+  z-index: 2;
+}
+.shape-containers {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  position: relative;
+  max-width: 100%;
+}
+.pexelsorashimazaki {
+  height: 72px;
+  width: 5px;
+  position: relative;
+  background-color: var(--background);
+  z-index: 1;
+}
+.thorough-precise-smart1 {
+  height: 72px;
+  flex: 1;
+  position: relative;
+  display: inline-block;
+  min-width: 266px;
+  max-width: 100%;
+  z-index: 1;
+}
+.address-label,
+.contact-details {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+.address-label {
+  width: 447px;
+  flex-direction: row;
+  gap: var(--gap-13xl);
+  font-size: var(--body-text-1-size);
+  font-family: var(--body-text-1);
+}
+.contact-details {
+  width: 936px;
+  flex-direction: column;
+  gap: var(--gap-lg);
+}
+.h4-btn {
+  height: 39px;
+  position: relative;
+  display: inline-block;
+}
+.text-button5 {
+  align-self: stretch;
+  border-radius: var(--br-59xl);
+  border: 2px solid var(--background);
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-3xs);
+  z-index: 1;
+}
+.container-header {
+  width: 271px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 0 var(--padding-lgi);
+  box-sizing: border-box;
+  font-size: var(--heading42-size);
+  font-family: var(--body-text-1);
+}
+.advocate-card,
+.footer-section {
+  display: flex;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+.footer-section {
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-end;
+  padding: var(--padding-441xl) var(--padding-54xl) var(--padding-33xl);
+  box-sizing: border-box;
+  position: relative;
+  gap: var(--gap-6xl);
+  margin-top: -110px;
+}
+.advocate-card {
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+}
+.frame-image {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 0 0 var(--padding-50xl) 0;
+  box-sizing: border-box;
+  max-width: 100%;
+  text-align: left;
+  font-size: var(--heading1-size);
+  color: var(--background);
+  font-family: var(--heading1);
+}
+@media screen and (max-width: 1300px) {
+  .footer-section {
+    flex-wrap: wrap;
+    padding-left: var(--padding-17xl);
+    padding-right: var(--padding-17xl);
+    box-sizing: border-box;
+  }
+}
+@media screen and (max-width: 1125px) {
+  .text-block1 {
+    display: none;
+  }
+  .footer-section,
+  .frame-image {
+    padding-bottom: var(--padding-15xl);
+    box-sizing: border-box;
+  }
+  .frame-image {
+    padding-bottom: var(--padding-26xl);
+  }
+}
+@media screen and (max-width: 800px) {
+  .experienced-lawyers-are {
+    font-size: var(--font-size-22xl);
+  }
+  .h4-btn {
+    font-size: var(--font-size-7xl);
+  }
+}
+@media screen and (max-width: 450px) {
+  .text-block1 {
+    gap: var(--gap-53xl);
+  }
+  .experienced-lawyers-are {
+    font-size: var(--font-size-6xl);
+  }
+  .pexelsorashimazaki {
+    width: 100%;
+    height: 5px;
+  }
+  .thorough-precise-smart1 {
+    font-size: var(--font-size-base);
+  }
+  .address-label {
+    flex-wrap: wrap;
+    gap: var(--gap-13xl);
+  }
+  .h4-btn {
+    font-size: var(--font-size-lgi);
+  }
+  .footer-section,
+  .frame-image {
+    padding-bottom: var(--padding-3xl);
+    box-sizing: border-box;
+  }
+  .frame-image {
+    padding-bottom: var(--padding-10xl);
+  }
+}

@@ -1,0 +1,62 @@
+.logo01-icon1 {
+  width: 59px;
+  height: 59px;
+  position: relative;
+  object-fit: cover;
+  z-index: 1;
+}
+.rectangle-frame1 {
+  align-self: stretch;
+  height: 2px;
+  position: relative;
+  background-color: var(--color-gray-200);
+  z-index: 1;
+}
+.logo01-parent {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--gap-xl);
+}
+.round-place-24px-icon2 {
+  height: 24px;
+  width: 24px;
+  position: relative;
+  object-fit: cover;
+  z-index: 1;
+}
+.imran-nating6,
+.jl-mampang-prapatan2,
+.multika-building-suite2 {
+  margin: 0;
+}
+.faulconer-drive3 {
+  align-self: stretch;
+  position: relative;
+  z-index: 1;
+}
+.address-frame,
+.background-footer {
+  align-self: stretch;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.address-frame {
+  flex: 1;
+  flex-direction: row;
+  gap: var(--gap-mid);
+}
+.background-footer {
+  height: 215px;
+  flex-direction: column;
+  padding: 0 0 var(--padding-6xs);
+  box-sizing: border-box;
+  gap: var(--gap-12xl);
+  text-align: left;
+  font-size: var(--body-text-1-size);
+  color: var(--white);
+  font-family: var(--body-text-1);
+}

@@ -1,0 +1,54 @@
+.thorough-precise-smart4 {
+  margin: 0;
+  width: 410px;
+  position: relative;
+  font-size: inherit;
+  line-height: 37px;
+  font-weight: 400;
+  font-family: inherit;
+  display: inline-block;
+  min-height: 152px;
+  max-width: 100%;
+}
+.tiny-btn10 {
+  position: relative;
+}
+.text-button14 {
+  width: 127px;
+  border-radius: var(--br-31xl);
+  border: 2px solid var(--primary);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-5xs) var(--padding-2xs) var(--padding-5xs)
+    var(--padding-sm);
+}
+.text-button-parent,
+.thorough-precise-smart-deli-parent {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--gap-3xl);
+  max-width: 100%;
+  text-align: left;
+  font-size: var(--tiny-text-size);
+  color: var(--primary);
+  font-family: var(--body-text-1);
+}
+.thorough-precise-smart-deli-parent {
+  gap: var(--gap-10xl);
+  flex-shrink: 0;
+  text-align: center;
+  font-size: var(--heading42-size);
+  color: var(--text);
+  font-family: var(--heading1);
+}
+@media screen and (max-width: 450px) {
+  .text-button14 {
+    width: calc(100% - 40px);
+  }
+}

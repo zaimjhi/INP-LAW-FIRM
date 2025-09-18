@@ -1,0 +1,144 @@
+.about-us8,
+.about-us9 {
+  position: relative;
+  display: inline-block;
+}
+.about-us8 {
+  width: 162px;
+}
+.about-us9 {
+  align-self: stretch;
+  height: 49px;
+  font-size: var(--heading31-size);
+  font-weight: 600;
+  font-family: inherit;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(171, 111, 103, 0.2);
+  z-index: 1;
+  margin: -49px 0 0;
+}
+.about-us-parent {
+  width: 232px;
+  height: 74px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 var(--padding-xl) 0 0;
+  box-sizing: border-box;
+}
+.get-to-know3 {
+  margin: 0;
+  align-self: stretch;
+  height: 144px;
+  position: relative;
+  font-size: var(--heading31-size);
+  font-weight: 400;
+  font-family: var(--heading1);
+  display: inline-block;
+}
+.frame-parent14 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-lg);
+  flex-shrink: 0;
+}
+.imran-nating-container1 {
+  align-self: stretch;
+  height: 168px;
+  position: relative;
+  display: inline-block;
+}
+.image-221 {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  border-radius: var(--br-mini);
+  border: 2px solid var(--primary);
+  box-sizing: border-box;
+}
+.image-23-icon1 {
+  position: absolute;
+  height: calc(100% - 6px);
+  width: calc(100% - 5.6px);
+  top: 3px;
+  right: 3px;
+  bottom: 3px;
+  left: 2.6px;
+  border-radius: var(--br-xs);
+  max-width: 100%;
+  overflow: hidden;
+  max-height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+.polygon-shape {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  margin: 0 !important;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+.our-involvement-icon {
+  height: 30px;
+  width: 29.9px;
+  position: relative;
+  object-fit: contain;
+  z-index: 2;
+}
+.video-play1 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-72xl) var(--padding-xl) var(--padding-71xl)
+    var(--padding-2xl);
+  position: relative;
+}
+.big-client-choose1,
+.blank-line8,
+.our-boutique-law1 {
+  margin: 0;
+}
+.our-boutique-law-container1 {
+  align-self: stretch;
+  height: 552px;
+  position: relative;
+  display: inline-block;
+}
+.advocate-card14,
+.frame-parent13 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.advocate-card14 {
+  align-items: flex-end;
+  gap: var(--gap-mini);
+  flex-shrink: 0;
+  text-align: justify;
+  color: var(--color-black);
+}
+.frame-parent13 {
+  height: 1226px;
+  align-items: flex-start;
+  padding: 0 var(--padding-3xs) var(--padding-8xs);
+  box-sizing: border-box;
+  gap: var(--gap-5xl);
+  text-align: left;
+  font-size: var(--body-text-1-size);
+  color: var(--text);
+  font-family: var(--body-text-1);
+}

@@ -1,0 +1,20 @@
+.empower-your-legal1 {
+  width: 410px;
+  height: 96px;
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+}
+.frame-parent21 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--gap-35xl);
+  max-width: 100%;
+  text-align: justify;
+  font-size: var(--body-text-1-size);
+  color: var(--color-black);
+  font-family: var(--body-text-1);
+}

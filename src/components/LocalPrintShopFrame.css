@@ -1,0 +1,108 @@
+.round-phone-24px-icon2 {
+  height: 24px;
+  width: 24px;
+}
+.round-phone-24px-icon2,
+.roundlocalprintshoppx {
+  position: relative;
+  z-index: 1;
+}
+.round-phone-24px-parent,
+.roundlocalprintshoppx-wrapper {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.roundlocalprintshoppx-wrapper {
+  flex-direction: column;
+  padding: var(--padding-10xs) 0 0;
+}
+.round-phone-24px-parent {
+  flex-direction: row;
+  gap: var(--gap-smi);
+}
+.social-media2 {
+  width: 146px;
+  position: relative;
+  color: var(--color-gray-400);
+  display: inline-block;
+  mix-blend-mode: normal;
+  box-sizing: border-box;
+  padding-right: var(--padding-xl);
+  z-index: 1;
+}
+.frame-parent12 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-21xl);
+}
+.round-local-printshop-24px-icon2 {
+  height: 24px;
+  width: 24px;
+  position: relative;
+  object-fit: cover;
+  z-index: 1;
+}
+.contact-us-text {
+  position: relative;
+  z-index: 1;
+}
+.footerbackground,
+.frame-parent11,
+.local-printshop-frame {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.local-printshop-frame {
+  flex-direction: column;
+  padding: var(--padding-10xs) 0 0;
+}
+.footerbackground,
+.frame-parent11 {
+  flex-direction: row;
+  gap: var(--gap-smi);
+}
+.frame-parent11 {
+  align-self: stretch;
+  justify-content: space-between;
+  gap: var(--gap-xl);
+}
+.frame-child15 {
+  width: 360px;
+  position: relative;
+  max-height: 100%;
+  object-fit: cover;
+  max-width: 100%;
+  z-index: 1;
+}
+.frame-parent10,
+.local-print-shop-frame3 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.frame-parent10 {
+  flex: 1;
+  flex-direction: column;
+  padding: 0 var(--padding-12xs) 0 0;
+  gap: var(--gap-base);
+}
+.local-print-shop-frame3 {
+  align-self: stretch;
+  flex-direction: row;
+  padding: 0 var(--padding-10xs) 0 0;
+  text-align: left;
+  font-size: var(--body-text-1-size);
+  color: var(--white);
+  font-family: var(--body-text-1);
+}
+@media screen and (max-width: 450px) {
+  .frame-parent11 {
+    flex-wrap: wrap;
+  }
+}

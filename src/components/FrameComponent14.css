@@ -1,0 +1,121 @@
+.round-place-24px-icon5 {
+  height: 24px;
+  width: 24px;
+  position: relative;
+  object-fit: cover;
+}
+.imran-nating9,
+.jl-mampang-prapatan5,
+.multika-building-suite5 {
+  margin: 0;
+}
+.faulconer-drive6 {
+  align-self: stretch;
+  position: relative;
+}
+.round-place-24px-container {
+  height: 96px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-mid);
+}
+.round-phone-24px-icon5 {
+  height: 24px;
+  width: 24px;
+  position: relative;
+}
+.message-field {
+  position: relative;
+}
+.empty-frame,
+.round-phone-24px-parent1 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.empty-frame {
+  flex-direction: column;
+  padding: var(--padding-10xs) 0 0;
+}
+.round-phone-24px-parent1 {
+  flex-direction: row;
+  gap: var(--gap-base);
+}
+.social-media5 {
+  width: 146px;
+  position: relative;
+  color: var(--color-gray-100);
+  display: inline-block;
+  mix-blend-mode: normal;
+  box-sizing: border-box;
+  padding-right: var(--padding-xl);
+}
+.frame-parent23 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-21xl);
+}
+.round-local-printshop-24px-icon5 {
+  height: 24px;
+  width: 24px;
+  position: relative;
+  object-fit: cover;
+}
+.div32 {
+  position: relative;
+}
+.wrapper2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: var(--padding-10xs) 0 0;
+}
+.round-local-printshop-24px-container,
+.roundlocalprintshoppx1 {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-base);
+}
+.roundlocalprintshoppx1 {
+  align-self: stretch;
+  justify-content: space-between;
+  gap: var(--gap-xl);
+}
+.frame-child36 {
+  width: 360px;
+  position: relative;
+  max-height: 100%;
+  object-fit: cover;
+  max-width: 100%;
+}
+.frame-parent22,
+.roundlocalprintshoppx-parent {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 var(--padding-7xs) 0 0;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.frame-parent22 {
+  padding: 0 var(--padding-3xs) var(--padding-xs);
+  gap: var(--gap-30xl);
+  text-align: left;
+  font-size: var(--body-text-1-size);
+  color: var(--text);
+  font-family: var(--body-text-1);
+}
+@media screen and (max-width: 450px) {
+  .roundlocalprintshoppx1 {
+    flex-wrap: wrap;
+  }
+}

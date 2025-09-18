@@ -1,0 +1,219 @@
+.field-text-goes2,
+.login-admin,
+.title2 {
+  position: relative;
+  font-family: var(--body-text-1);
+  color: var(--text);
+}
+.login-admin {
+  margin: 0;
+  height: 49px;
+  font-size: var(--heading31-size);
+  font-weight: 600;
+  text-align: justify;
+  display: inline-block;
+}
+.field-text-goes2,
+.title2 {
+  text-align: left;
+}
+.title2 {
+  height: 24px;
+  font-size: var(--body-text-1-size);
+  display: inline-block;
+}
+.field-text-goes2 {
+  font-size: var(--tiny-text-size);
+}
+.input-field3,
+.inputs-dropdowns3 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.input-field3 {
+  height: 50px;
+  border-radius: var(--br-7xs);
+  background-color: var(--background);
+  border: 1px solid var(--disable);
+  box-sizing: border-box;
+  overflow: hidden;
+  flex-shrink: 0;
+  justify-content: center;
+  padding: 0 var(--padding-xs);
+  white-space: nowrap;
+}
+.inputs-dropdowns3 {
+  justify-content: flex-start;
+  gap: var(--gap-3xs);
+}
+.field-text-goes3,
+.title3 {
+  position: relative;
+  font-size: var(--body-text-1-size);
+  font-family: var(--body-text-1);
+  color: var(--text);
+  text-align: left;
+}
+.field-text-goes3 {
+  font-size: var(--tiny-text-size);
+}
+.input-field4,
+.inputs-dropdowns4 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.input-field4 {
+  height: 50px;
+  border-radius: var(--br-7xs);
+  background-color: var(--background);
+  border: 1px solid var(--disable);
+  box-sizing: border-box;
+  overflow: hidden;
+  flex-shrink: 0;
+  justify-content: center;
+  padding: 0 var(--padding-xs);
+  white-space: nowrap;
+}
+.inputs-dropdowns4 {
+  justify-content: flex-start;
+  gap: var(--gap-3xs);
+}
+.body-btn10 {
+  position: relative;
+  font-size: var(--body-text-1-size);
+  font-family: var(--body-text-1);
+  color: var(--background);
+  text-align: left;
+}
+.body-btn9 {
+  width: 137px;
+  border-radius: var(--br-31xl);
+  background-color: var(--primary);
+  border: 2px solid var(--primary);
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-3xs) var(--padding-lg);
+}
+.inputs-dropdowns-frame,
+.navbar-component {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+.inputs-dropdowns-frame {
+  margin: 0;
+  width: 578px;
+  border-radius: var(--br-xl);
+  background-color: var(--white);
+  box-shadow: 0 4px 100px rgba(0, 0, 0, 0.25);
+  border: 2px solid var(--secondary);
+  box-sizing: border-box;
+  align-items: flex-start;
+  padding: var(--padding-71xl) 62px var(--padding-71xl) var(--padding-39xl);
+  gap: var(--gap-18xl);
+}
+.navbar-component {
+  align-self: stretch;
+  align-items: center;
+  gap: var(--gap-137xl);
+}
+.body-btn12 {
+  align-self: stretch;
+  width: 132px;
+  position: relative;
+  display: inline-block;
+}
+.body-btn11 {
+  align-self: stretch;
+  flex: 1;
+  border-radius: var(--br-31xl);
+  border: 2px solid var(--background);
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-3xs);
+}
+.background-frame,
+.k-login-page {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.background-frame {
+  width: 332px;
+  height: 44px;
+  flex-direction: row;
+  padding: 0 var(--padding-61xl);
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.k-login-page {
+  width: 100%;
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+  flex-direction: column;
+  gap: var(--gap-3434xl);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+  letter-spacing: normal;
+  text-align: left;
+  font-size: var(--body-text-1-size);
+  color: var(--background);
+  font-family: var(--body-text-1);
+}
+@media screen and (max-width: 800px) {
+  .login-admin {
+    font-size: var(--heading42-size);
+  }
+  .navbar-component {
+    gap: var(--gap-137xl);
+  }
+  .k-login-page {
+    gap: var(--gap-3434xl);
+  }
+}
+@media screen and (max-width: 675px) {
+  .inputs-dropdowns-frame {
+    gap: var(--gap-18xl);
+    padding: var(--padding-39xl) 31px var(--padding-39xl) var(--padding-10xl);
+    box-sizing: border-box;
+    width: calc(100% - 40px);
+  }
+}
+@media screen and (max-width: 450px) {
+  .login-admin {
+    font-size: var(--font-size-5xl);
+  }
+  .body-btn10,
+  .title2,
+  .title3 {
+    font-size: var(--font-size-base);
+  }
+  .navbar-component {
+    gap: var(--gap-137xl);
+  }
+  .body-btn12 {
+    font-size: var(--font-size-base);
+  }
+  .background-frame {
+    padding-left: var(--padding-xl);
+    padding-right: var(--padding-xl);
+    box-sizing: border-box;
+  }
+  .k-login-page {
+    gap: var(--gap-3434xl);
+  }
+}

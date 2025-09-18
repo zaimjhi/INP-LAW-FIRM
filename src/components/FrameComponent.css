@@ -1,0 +1,546 @@
+.our-advocates,
+.our-advocates1 {
+  position: relative;
+  display: inline-block;
+}
+.our-advocates {
+  margin: 0;
+  height: 49px;
+  font-size: inherit;
+  font-weight: 600;
+  font-family: inherit;
+  -webkit-text-stroke: 1px rgba(171, 111, 103, 0.2);
+}
+.our-advocates1 {
+  width: 162px;
+  font-size: var(--body-text-1-size);
+  color: var(--text);
+  flex-shrink: 0;
+  z-index: 1;
+  margin-left: -162px;
+}
+.our-advocates-parent {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.discover-the-distinctive {
+  margin: 0;
+  height: 228px;
+  flex: 1;
+  position: relative;
+  font-size: var(--heading21-size);
+  font-weight: 400;
+  font-family: var(--heading1);
+  color: var(--text);
+  white-space: pre-wrap;
+  text-align: justify;
+  display: inline-block;
+  min-width: 624px;
+  max-width: 100%;
+}
+.frame-parent6 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-mini);
+  max-width: 100%;
+  font-size: var(--heading31-size);
+}
+.image-70-icon3 {
+  height: 409px;
+  width: 614px;
+  position: absolute;
+  margin: 0 !important;
+  top: -344px;
+  right: -31px;
+  border-radius: var(--br-xl);
+  background-image: url(/public/image-70@2x.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+}
+.image-70-container,
+.imran-nating-sh2 {
+  flex: 1;
+  position: relative;
+  max-width: 100%;
+}
+.imran-nating-sh2 {
+  margin: 0;
+  font-size: inherit;
+  font-weight: 400;
+  font-family: inherit;
+  display: inline-block;
+  z-index: 1;
+}
+.image-70-container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.image-712 {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  margin: 0 !important;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  border-radius: var(--br-6xl);
+  border: 2px solid var(--secondary);
+  box-sizing: border-box;
+  z-index: 2;
+}
+.advocate-card10 {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: center;
+  padding: var(--padding-16xl) var(--padding-20xl) var(--padding-16xl)
+    var(--padding-15xl);
+  box-sizing: border-box;
+  position: relative;
+  min-width: 409px;
+  min-height: 425px;
+  max-width: 100%;
+}
+.image-70-icon4 {
+  height: 409px;
+  width: 614px;
+  position: absolute;
+  margin: 0 !important;
+  top: -344px;
+  right: -31px;
+  border-radius: var(--br-xl);
+  object-fit: cover;
+}
+.imran-nating-sh3 {
+  margin: 0;
+  flex: 1;
+  position: relative;
+  font-size: inherit;
+  font-weight: 400;
+  font-family: inherit;
+  display: inline-block;
+  max-width: 100%;
+  z-index: 1;
+}
+.image-70-parent1 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  position: relative;
+  max-width: 100%;
+}
+.image-713 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  margin: 0 !important;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  border-radius: var(--br-6xl);
+  border: 2px solid var(--secondary);
+  box-sizing: border-box;
+  z-index: 2;
+}
+.advocate-card11 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding: var(--padding-16xl) var(--padding-20xl) var(--padding-16xl)
+    var(--padding-15xl);
+  box-sizing: border-box;
+  position: relative;
+  min-width: 409px;
+  min-height: 425px;
+  max-width: 100%;
+}
+.advocate-card-parent {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-5xl);
+  max-width: 100%;
+  color: var(--background);
+  font-family: var(--heading1);
+}
+.our-another-associate {
+  margin: 0;
+  height: 49px;
+  width: 960px;
+  position: relative;
+  font-size: inherit;
+  font-weight: 600;
+  font-family: inherit;
+  display: inline-block;
+  flex-shrink: 0;
+  max-width: 100%;
+}
+.rectangle-frame {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  max-width: 100%;
+  text-align: justify;
+  font-size: var(--heading31-size);
+}
+.advocates-bar {
+  align-self: stretch;
+  height: 3px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.icon19 {
+  height: 44px;
+  width: 39px;
+  position: relative;
+}
+.happy-rayna-stephany {
+  margin: 0;
+  width: 867px;
+  position: relative;
+  font-size: inherit;
+  font-weight: 500;
+  font-family: inherit;
+  display: inline-block;
+  flex-shrink: 0;
+  max-width: calc(100% - 154px);
+}
+.icon20 {
+  height: 17px;
+  width: 35px;
+  position: relative;
+}
+.icon-frame {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--gap-21xl);
+  max-width: 100%;
+}
+.lorem-ipsum-dolor6 {
+  width: 867px;
+  height: 168px;
+  position: relative;
+  font-size: var(--body-text-1-size);
+  color: var(--color-black);
+  display: inline-block;
+  max-width: 100%;
+}
+.icon-vector {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--gap-2xl);
+  max-width: 100%;
+}
+.profile-advocates {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 0 var(--padding-11xs) var(--padding-4xs);
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.advocates-bar1 {
+  align-self: stretch;
+  height: 3px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.icon21 {
+  height: 44px;
+  width: 39px;
+  position: relative;
+}
+.happy-rayna-stephany1 {
+  margin: 0;
+  width: 867px;
+  position: relative;
+  font-size: inherit;
+  font-weight: 500;
+  font-family: inherit;
+  display: inline-block;
+  flex-shrink: 0;
+  max-width: calc(100% - 142px);
+}
+.icon22 {
+  height: 35px;
+  width: 17px;
+  position: relative;
+  object-fit: contain;
+}
+.profile-advocates1 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 var(--padding-5xs) 0 var(--padding-6xs);
+  box-sizing: border-box;
+  gap: var(--gap-24xl);
+  max-width: 100%;
+}
+.advocates-bar2 {
+  align-self: stretch;
+  height: 3px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.icon23 {
+  height: 44px;
+  width: 39px;
+  position: relative;
+}
+.happy-rayna-stephany2 {
+  margin: 0;
+  width: 867px;
+  position: relative;
+  font-size: inherit;
+  font-weight: 500;
+  font-family: inherit;
+  display: inline-block;
+  flex-shrink: 0;
+  max-width: calc(100% - 142px);
+}
+.icon24 {
+  height: 35px;
+  width: 17px;
+  position: relative;
+  object-fit: contain;
+}
+.profile-advocates2 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 var(--padding-5xs) 0 var(--padding-6xs);
+  box-sizing: border-box;
+  gap: var(--gap-24xl);
+  max-width: 100%;
+}
+.advocates-bar3 {
+  align-self: stretch;
+  height: 3px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.icon25 {
+  height: 44px;
+  width: 39px;
+  position: relative;
+}
+.happy-rayna-stephany3 {
+  margin: 0;
+  height: 40px;
+  width: 867px;
+  position: relative;
+  font-size: inherit;
+  font-weight: 500;
+  font-family: inherit;
+  display: inline-block;
+  flex-shrink: 0;
+  max-width: calc(100% - 142px);
+}
+.icon26 {
+  height: 35px;
+  width: 17px;
+  position: relative;
+  object-fit: contain;
+}
+.profile-advocates3 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 var(--padding-5xs) 0 var(--padding-6xs);
+  box-sizing: border-box;
+  gap: var(--gap-24xl);
+  max-width: 100%;
+}
+.footer-background2 {
+  align-self: stretch;
+  height: 3px;
+  position: relative;
+  background-color: var(--secondary);
+}
+.icon27 {
+  height: 44px;
+  width: 39px;
+  position: relative;
+}
+.happy-rayna-stephany4 {
+  margin: 0;
+  width: 867px;
+  position: relative;
+  font-size: inherit;
+  font-weight: 500;
+  font-family: inherit;
+  display: inline-block;
+  flex-shrink: 0;
+  max-width: calc(100% - 142px);
+}
+.icon28 {
+  height: 35px;
+  width: 17px;
+  position: relative;
+  object-fit: contain;
+}
+.profile-advocates4 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 var(--padding-5xs) 0 var(--padding-6xs);
+  box-sizing: border-box;
+  gap: var(--gap-24xl);
+  max-width: 100%;
+}
+.thorough-precise-smart2 {
+  align-self: stretch;
+  align-items: center;
+  gap: var(--gap-20xl);
+}
+.frame-parent5,
+.text-hover-frame,
+.thorough-precise-smart2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+.text-hover-frame {
+  width: 1024px;
+  align-items: center;
+  gap: var(--gap-20xl);
+  color: var(--text);
+}
+.frame-parent5 {
+  width: 1324px;
+  align-items: flex-end;
+  padding: 0 var(--padding-xl) var(--padding-177xl);
+  box-sizing: border-box;
+  gap: var(--gap-45xl);
+  text-align: left;
+  font-size: var(--heading42-size);
+  color: transparent;
+  font-family: var(--body-text-1);
+}
+@media screen and (max-width: 1200px) {
+  .frame-parent5 {
+    padding-bottom: var(--padding-108xl);
+    box-sizing: border-box;
+  }
+}
+@media screen and (max-width: 1050px) {
+  .our-advocates {
+    font-size: var(--heading42-size);
+  }
+  .discover-the-distinctive {
+    font-size: var(--font-size-32xl);
+  }
+  .imran-nating-sh2,
+  .imran-nating-sh3 {
+    font-size: var(--font-size-7xl);
+  }
+  .our-another-associate {
+    font-size: var(--heading42-size);
+  }
+  .happy-rayna-stephany,
+  .happy-rayna-stephany1,
+  .happy-rayna-stephany2,
+  .happy-rayna-stephany3,
+  .happy-rayna-stephany4 {
+    font-size: var(--font-size-7xl);
+  }
+  .frame-parent5 {
+    padding-bottom: var(--padding-64xl);
+    box-sizing: border-box;
+  }
+}
+@media screen and (max-width: 750px) {
+  .advocate-card10,
+  .advocate-card11,
+  .discover-the-distinctive {
+    min-width: 100%;
+  }
+  .icon-frame {
+    gap: var(--gap-21xl);
+  }
+  .profile-advocates {
+    gap: var(--gap-20xl);
+  }
+  .profile-advocates1,
+  .profile-advocates2,
+  .profile-advocates3,
+  .profile-advocates4 {
+    gap: var(--gap-24xl);
+  }
+  .text-hover-frame,
+  .thorough-precise-smart2 {
+    gap: var(--gap-20xl);
+  }
+  .frame-parent5 {
+    gap: var(--gap-45xl);
+  }
+}
+@media screen and (max-width: 450px) {
+  .our-advocates {
+    font-size: var(--font-size-5xl);
+  }
+  .our-advocates1 {
+    font-size: var(--font-size-base);
+  }
+  .discover-the-distinctive {
+    font-size: var(--font-size-19xl);
+  }
+  .imran-nating-sh2,
+  .imran-nating-sh3 {
+    font-size: var(--font-size-lgi);
+  }
+  .our-another-associate {
+    font-size: var(--font-size-5xl);
+  }
+  .happy-rayna-stephany {
+    font-size: var(--font-size-lgi);
+  }
+  .lorem-ipsum-dolor6 {
+    font-size: var(--font-size-base);
+  }
+  .happy-rayna-stephany1,
+  .happy-rayna-stephany2,
+  .happy-rayna-stephany3,
+  .happy-rayna-stephany4 {
+    font-size: var(--font-size-lgi);
+  }
+  .frame-parent5 {
+    gap: var(--gap-45xl);
+    padding-bottom: var(--padding-35xl);
+    box-sizing: border-box;
+  }
+}

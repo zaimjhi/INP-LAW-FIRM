@@ -1,0 +1,221 @@
+.slideshow-icon1 {
+  align-self: stretch;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  max-height: 100%;
+  object-fit: cover;
+}
+.our-firm-is1,
+.our-practice-area1 {
+  position: relative;
+  display: inline-block;
+}
+.our-practice-area1 {
+  margin: 0;
+  width: 365px;
+  height: 48px;
+  font-size: inherit;
+  font-weight: 400;
+  font-family: inherit;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding-right: var(--padding-xl);
+}
+.our-firm-is1 {
+  align-self: stretch;
+  height: 96px;
+  font-size: var(--body-text-1-size);
+  font-family: var(--body-text-1);
+  color: var(--color-black);
+  text-align: justify;
+}
+.bankruptcy-and-postponement1,
+.round-phone-frame {
+  height: 38px;
+  position: relative;
+  display: inline-block;
+}
+.bankruptcy-and-postponement1 {
+  height: 48px;
+  flex: 1;
+  font-size: var(--body-text-1-size);
+  font-family: var(--body-text-1);
+  color: var(--color-black);
+  text-align: justify;
+  max-width: 100%;
+}
+.frame-frame {
+  width: 410px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-3xl);
+}
+.rectangle-rectangle {
+  align-self: stretch;
+  height: 1px;
+  position: relative;
+  background-color: var(--color-gainsboro);
+}
+.footer-instance1 {
+  height: 38px;
+  position: relative;
+  display: inline-block;
+}
+.commercial-litigation1 {
+  align-self: stretch;
+  position: relative;
+}
+.background-rectangle5,
+.footer-instance-parent {
+  display: flex;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+.background-rectangle5 {
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0 0 var(--padding-9xs);
+  box-sizing: border-box;
+  min-width: 247px;
+  text-align: justify;
+  font-size: var(--body-text-1-size);
+  color: var(--color-black);
+  font-family: var(--body-text-1);
+}
+.footer-instance-parent {
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-end;
+  gap: var(--gap-lg);
+}
+.frame-frame-frame {
+  width: 410px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-xs);
+}
+.frame-frame-frame-child {
+  align-self: stretch;
+  height: 1px;
+  position: relative;
+  background-color: var(--color-gainsboro);
+}
+.div11 {
+  height: 38px;
+  position: relative;
+  display: inline-block;
+}
+.real-estate1 {
+  align-self: stretch;
+  position: relative;
+}
+.real-estate-property-container {
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0 0 var(--padding-9xs);
+  box-sizing: border-box;
+  min-width: 247px;
+  max-width: 100%;
+  text-align: justify;
+  font-size: var(--body-text-1-size);
+  color: var(--color-black);
+  font-family: var(--body-text-1);
+}
+.frame-frame-frame1,
+.parent,
+.real-estate-property-container {
+  display: flex;
+  justify-content: flex-start;
+}
+.parent {
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-end;
+  gap: var(--gap-lg);
+  max-width: 100%;
+}
+.frame-frame-frame1 {
+  width: 410px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--gap-xs);
+}
+.frame-frame-frame-item {
+  align-self: stretch;
+  height: 1px;
+  position: relative;
+  background-color: var(--color-gainsboro);
+}
+.div12 {
+  height: 38px;
+  position: relative;
+  display: inline-block;
+}
+.company-commercial-issues1 {
+  align-self: stretch;
+  position: relative;
+}
+.company-commercial-issues-container,
+.group {
+  display: flex;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+.company-commercial-issues-container {
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0 0 var(--padding-9xs);
+  box-sizing: border-box;
+  min-width: 247px;
+  text-align: justify;
+  font-size: var(--body-text-1-size);
+  color: var(--color-black);
+  font-family: var(--body-text-1);
+}
+.group {
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-end;
+  gap: var(--gap-lg);
+}
+.frame-commercial-litigation,
+.frame-frame-frame2,
+.slideshow-parent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.frame-frame-frame2 {
+  width: 410px;
+  gap: var(--gap-xs);
+}
+.frame-commercial-litigation,
+.slideshow-parent {
+  max-width: 100%;
+}
+.frame-commercial-litigation {
+  width: 410px;
+  overflow-x: auto;
+  gap: var(--gap-mid);
+  font-size: var(--heading42-size);
+}
+.slideshow-parent {
+  align-self: stretch;
+  padding: 0 var(--padding-3xs) var(--padding-14xl);
+  box-sizing: border-box;
+  gap: var(--gap-11xl);
+  flex-shrink: 0;
+  text-align: left;
+  font-size: var(--heading31-size);
+  color: var(--text);
+  font-family: var(--heading1);
+}
